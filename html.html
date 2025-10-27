@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="fa" dir="rtl">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>رزومه مهمد مهدی عرشی</title>
+        <style>
+            /* استایل کلی */
+            
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Tahoma', 'Arial', sans-serif;
+            }
+            
+            body {
+                background-color: #f5f5f5;
+                color: #333;
+                line-height: 1.6;
+                padding: 20px;
+            }
+            
+            .resume {
+                max-width: 800px;
+                margin: 0 auto;
+                background-color: white;
+                padding: 40px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+            /* هدر و اطلاعات تماس */
+            
+            .header {
+                text-align: center;
+                margin-bottom: 30px;
+                border-bottom: 2px solid #333;
+                padding-bottom: 20px;
+            }
+            
+            .name {
+                font-size: 28px;
+                margin-bottom: 15px;
+                color: #2c3e50;
+            }
+            
+            .contact-info {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+            
+            .contact-item {
+                display: flex;
+                align-items: center;
+            }
+            /* بخش‌های رزومه */
+            
+            .section {
+                margin-bottom: 30px;
+            }
+            
+            .section-title {
+                font-size: 20px;
+                margin-bottom: 15px;
+                color: #2c3e50;
+                border-bottom: 1px solid #ddd;
+                padding-bottom: 5px;
+            }
+            /* مهارت‌ها */
+            
+            .skills {
+                list-style-type: none;
+            }
+            
+            .skills li {
+                margin-bottom: 8px;
+                padding-right: 15px;
+                position: relative;
+            }
+            
+            .skills li:before {
+                content: "•";
+                position: absolute;
+                right: 0;
+                color: #3498db;
+            }
+            /* جدول تحصیلات */
+            
+            .education-table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+            
+            .education-table th,
+            .education-table td {
+                padding: 10px;
+                text-align: right;
+                border-bottom: 1px solid #ddd;
+            }
+            
+            .education-table th {
+                background-color: #f8f9fa;
+                font-weight: bold;
+            }
+            /* تجربیات شغلی */
+            
+            .experience {
+                margin-bottom: 20px;
+            }
+            
+            .job-title {
+                font-weight: bold;
+                margin-bottom: 5px;
+                color: #e7e7e7;
+            }
+            
+            .company {
+                font-style: italic;
+                margin-bottom: 5px;
+            }
+            
+            .duration {
+                color: #7f8c8d;
+                margin-bottom: 10px;
+            }
+            
+            .job-description {
+                margin-right: 15px;
+            }
+            /* گواهی‌نامه‌ها */
+            
+            .certificates {
+                list-style-type: none;
+            }
+            
+            .certificates li {
+                margin-bottom: 10px;
+                padding-right: 15px;
+                position: relative;
+            }
+            
+            .certificates li:before {
+                content: "•";
+                position: absolute;
+                right: 0;
+                color: #3498db;
+            }
+            /* خط جداکننده */
+            
+            hr {
+                border: none;
+                border-top: 2px solid #f51414;
+                margin: 30px 0;
+            }
+            /* واکنش‌گرایی */
+            
+            @media (max-width: 600px) {
+                .resume {
+                    padding: 20px;
+                }
+                .contact-info {
+                    flex-direction: column;
+                    align-items: center;
+                }
+                .education-table {
+                    font-size: 14px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="resume">
+            <div class="header">
+                <h1 class="name">رزومه محمد مهدی عرشی</h1>
+                <div class="contact-info">
+                    <div class="contact-item">+98 912 345 6789 :تلفن</div>
+                    <div class="contact-item">mohamad mahdiarshi@example.com :ایمیل</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">درباره من</h2>
+                <p> محمد مهدی عرشی یک مهندس نرم افزار متعهد است که در توسعه وب و برنامه توسعی تخصص دارد. او به ساخت اپلیکیشن‌های مقیاس‌پذیر و کارآمد علاقه‌مند است و به دنبال فرصت‌هایی برای نوآوری و حل مشکلات پیچیده در صنعت فناوری اطلاعات می‌باشد.</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">مهارت‌ها</h2>
+                <ul class="skills">
+                    <li>جاوا اسکریپت (React, Node)</li>
+                    <li>پایتون (Flask, Django)</li>
+                    <li>مدیریت پایگاه داده (MySQL, MongoDB)</li>
+                    <li>روش‌های چابک (Agile)</li>
+                    <li>حل مسائل و اشکال‌زدایی</li>
+                </ul>
+            </div>
+            <hr>
+
+            <div class="section">
+                <h2 class="section-title">تحصیلات</h2>
+                <table class="education-table">
+                    <thead>
+                        <tr>
+                            <th>مدرک</th>
+                            <th>مؤسسه</th>
+                            <th>سال فارغ‌التحصیلی</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>کارشناسی گرافیک</td>
+                            <td>طالبی</td>
+                            <td>1402</td>
+                        </tr>
+                        <tr>
+                            <td>کارشناسی ارشدمهندسی نرم افزار</td>
+                            <td>دانشگاه ازاد</td>
+                            <td>1403</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <hr>
+
+            <style>
+                .education-table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin: 20px 0;
+                    font-family: 'B Nazanin', Tahoma, sans-serif;
+                    direction: rtl;
+                }
+                
+                .education-table th,
+                .education-table td {
+                    border: 2px solid #db0000;
+                    padding: 12px 15px;
+                    text-align: center;
+                    font-size: 14px;
+                }
+                
+                .education-table th {
+                    background-color: #bebebe;
+                    color: white;
+                    font-weight: bold;
+                    border-bottom: 3px solid #ff0000;
+                }
+                
+                .education-table tr {
+                    border-bottom: 1px solid #ddd;
+                }
+                
+                .education-table tr:nth-child(even) {
+                    background-color: #ffecec;
+                }
+                
+                .education-table tr:hover {
+                    background-color: #e1e1e1;
+                    transition: background-color 0.3s ease;
+                }
+                
+                .education-table thead {
+                    border-bottom: 3px solid #efefef;
+                }
+                
+                .education-table tbody tr {
+                    border-bottom: 1px solid #ccc;
+                }
+            </style>
+
+            <div class="section">
+                <h2 class="section-title">تجربیات شغلی</h2>
+
+                <div class="experience">
+                    <div class="job-title">مهندس نرم افزار</div>
+                    <div class="company">راهکارهای فناوری</div>
+                    <div class="duration">1403 - تاکنون</div>
+                    <p class="job-description">توسعه و نگهداری اپلیکیشن‌های وب، همکاری نزدیک با مشتریان برای اطمینان از توافق بروز‌ها یا نیازهای آنها. هدایت تیمی از توسعه‌دهندگان جوان برای ایجاد راه‌حل‌های مقیاس‌پذیر با استفاده از React و Node.</p>
+                </div>
+
+                <div class="experience">
+                    <div class="job-title">توسعه‌دهنده بک‌اند (کارآموز)</div>
+                    <div class="company">شرکت نوآور</div>
+                    <div class="duration">1402 - 1403</div>
+                    <p class="job-description">کار بر روی منطق سمت سرور، ساخت RESTful API با استفاده از Node و ادغام پایگاه‌های داده با MySQL و MongoDB.</p>
+                </div>
+
+                <div class="experience">
+                    <div class="job-title">توسعه‌دهنده فرانت‌اند (کارآموز)</div>
+                    <div class="company">شرکت استارتاپ</div>
+                    <div class="duration">1402 - 1403</div>
+                    <p class="job-description">توسعه رابط کاربری تعاملی با استفاده از React و همکاری با تیم طراحی برای پیاده‌سازی طراحی‌های واکنش‌گرا.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">گواهی نامه‌ها</h2>
+                <ul class="certificates">
+                    <li>مدیر پروژه چابک - 1403</li>
+                    <li>گواهی توسعه وب کامل - 1401</li>
+                    <li>معمار نرم افزار - 1402</li>
+                </ul>
+            </div>
+        </div>
+    </body>
+
+    </html>
+</body>
+
+</html>
